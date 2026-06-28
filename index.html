@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head><title>Arrow Function</title></head>
+<body>
+
+<h1>Arrow Function in JS</h1>
+
+<h2>Basic Arrow</h2>
+<p id="o1"></p>
+
+<h2>Single Param</h2>
+<p id="o2"></p>
+
+<h2>No Param</h2>
+<p id="o3"></p>
+
+<h2>Implicit Return</h2>
+<p id="o4"></p>
+
+<script>
+let add = (a, b) => a + b;
+document.getElementById("o1").innerText = add(5, 3);
+
+let square = x => x * x;
+document.getElementById("o2").innerText = square(4);
+
+let greet = () => "Hello!";
+document.getElementById("o3").innerText = greet();
+
+let nums = [1, 2, 3];
+let squared = nums.map(n => n * n);
+document.getElementById("o4").innerText = squared.join(", ");
+</script>
+
+</body>
+</html>
